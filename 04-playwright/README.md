@@ -14,9 +14,9 @@ npx playwright show-report   # open the HTML report
 
 ## Latest result (30 Dec 2026)
 
-3 tests pass and 1 fails. "Login with a wrong password shows an error" fails because of a bug in ParaBank:
-the login page currently accepts any password, and even a username that does not exist, and opens an account
-overview. I confirmed this in separate clean browser sessions. The API still rejects an unknown user with a 400.
+All 4 tests pass. This is the run shown in `html-report.png`.
 
-The test checks for the correct behaviour, so I left it unchanged. All 4 tests passed on 29 Dec 2026, which is
-the run shown in `html-report.png`.
+An earlier run on the same day had 3 passes and 1 failure. "Login with a wrong password shows an error" failed
+because the ParaBank login page was accepting any password, and even a username that does not exist. I confirmed
+this in separate clean browser sessions. The site has since gone back to rejecting wrong passwords. The test checks
+for the correct behaviour, so I did not change its steps or assertions.

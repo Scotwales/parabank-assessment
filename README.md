@@ -14,6 +14,8 @@
 
 ## Time spent
 
+Time tracker screenshot: `time-tracker.png`
+
 | Section | Time (approx.) |
 |---|---|
 | 1. Business logic | 15 min |
@@ -34,7 +36,7 @@ The times per section are an approximate split of the 3 hours.
 
 - Section 2: Part B tests check for correct behaviour, so its four failures are bugs in ParaBank.
 - Section 3: the brief's `bod@example.com` is a typo for `bob@example.com`, the only one the app accepts.
-- Section 4: the wrong-password test failed on 30 Dec 2026 because ParaBank accepted any login. Details are in its README.
+- Section 4: the wrong-password test failed in one run on 30 Dec 2026 because ParaBank was accepting any login. It passes in the latest run. Details are in its README.
 - Section 7: money is held while a transfer is Pending, and the fee is refunded if it fails.
 - Sections 7 and 8: the daily limit counts the transfer amount only, not the fee.
 - Section 8: only SUCCESS transfers count towards the daily limit.

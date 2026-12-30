@@ -1,14 +1,9 @@
 const { test, expect } = require('./fixtures');
 
-test.afterEach(async ({ page }) => {
-  await page.waitForTimeout(5000);
-});
-
 test('register a new user', async ({ page, registerPage, user }) => {
   await registerPage.register(user);
   await expect(registerPage.successMessage).toBeVisible();
   await expect(page.getByRole('heading', { name: `Welcome ${user.username}` })).toBeVisible();
-  
 });
 
 test('login with a wrong password shows an error', async ({ page, registerPage, loginPage, user }) => {

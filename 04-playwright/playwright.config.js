@@ -15,9 +15,6 @@ module.exports = defineConfig({
   },
   projects: [{
     name: 'chromium',
-    use: {
-      ...devices['Desktop Chrome'],
-      launchOptions: { slowMo: 500 },
-    },
+    use: { ...devices['Desktop Chrome'] },
   }],
 });

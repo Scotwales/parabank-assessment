@@ -7,11 +7,22 @@ so the script targets that. The "records" in the brief are pizza ratings here.
 
 ## What do the results show?
 
-The p95 response time was 4.83 s, so the 800 ms threshold **failed**. The error rate was 0% (460 requests,
-all checks passed) at about 4.1 requests per second. The median was only 310 ms, so most requests were fast
-and a small number were very slow (the slowest took 30.8 s). My internet connection was unstable, with pings to
-8.8.8.8 ranging from 22 ms to 1,267 ms shortly after the test, so I cannot say the API itself is slow. I would
-repeat the test from a stable network or a cloud machine before reporting a performance bug.
+Both thresholds **passed** in the latest run (30 Dec 2026). The p95 response time was 258 ms against a limit of
+800 ms, and the error rate was 0% (1,130 requests, all checks passed) at about 10.6 requests per second. The
+median was 239 ms and the slowest request took 367 ms, so response times were steady with up to 10 users.
+
+| | 29 Dec 2026 | 30 Dec 2026 |
+|---|---|---|
+| p95 (limit 800 ms) | 4.83 s, **failed** | 258 ms, **passed** |
+| Median | 310 ms | 239 ms |
+| Slowest request | 30.8 s | 367 ms |
+| Error rate | 0% | 0% |
+| Requests | 460 | 1,130 |
+| Ping to 8.8.8.8 | 22 to 1,267 ms, shortly after the test | 13 to 69 ms, during the test |
+
+The script was the same both times. My connection was unstable during the first run and stable during the second,
+so the network is the most likely cause of the first failure, not the API. This is a light load of 10 users, so it
+does not show how the API behaves under heavy traffic.
 
 ## How would I load test a money transfer endpoint?
 

@@ -42,6 +42,6 @@ The times per section are an approximate split of the 3 hours.
 
 ## What I would do next
 
-- Repeat the k6 test on a stable network, because the p95 threshold failed on an unstable connection.
+- Run the k6 test with more users in a private test environment, because 10 users is only a light load.
 - Test the `<script>` input on a private copy of ParaBank, because Cloudflare blocked it on the public site.
 - Add Playwright tests for invalid transfers, such as an amount larger than the balance.

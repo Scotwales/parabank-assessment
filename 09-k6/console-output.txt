@@ -3,7 +3,7 @@
   █ THRESHOLDS 
 
     http_req_duration
-    ✗ 'p(95)<800' p(95)=4.83s
+    ✓ 'p(95)<800' p(95)=258.2ms
 
     http_req_failed
     ✓ 'rate<0.01' rate=0.00%
@@ -11,9 +11,9 @@
 
   █ TOTAL RESULTS 
 
-    checks_total.......: 460     4.109238/s
-    checks_succeeded...: 100.00% 460 out of 460
-    checks_failed......: 0.00%   0 out of 460
+    checks_total.......: 1130    10.561523/s
+    checks_succeeded...: 100.00% 1130 out of 1130
+    checks_failed......: 0.00%   0 out of 1130
 
     ✓ register: status 201
     ✓ login: status 200
@@ -21,21 +21,20 @@
     ✓ create rating: status 201
 
     HTTP
-    http_req_duration..............: avg=1.33s min=215.33ms med=310.18ms max=30.76s p(90)=2.99s p(95)=4.83s 
-      { expected_response:true }...: avg=1.33s min=215.33ms med=310.18ms max=30.76s p(90)=2.99s p(95)=4.83s 
-    http_req_failed................: 0.00%  0 out of 460
-    http_reqs......................: 460    4.109238/s
+    http_req_duration..............: avg=239.7ms min=209.36ms med=238.91ms max=366.97ms p(90)=253.52ms p(95)=258.2ms
+      { expected_response:true }...: avg=239.7ms min=209.36ms med=238.91ms max=366.97ms p(90)=253.52ms p(95)=258.2ms
+    http_req_failed................: 0.00%  0 out of 1130
+    http_reqs......................: 1130   10.561523/s
 
     EXECUTION
-    iteration_duration.............: avg=3.74s min=1.45s    med=1.97s    max=31.99s p(90)=7.44s p(95)=10.45s
-    iterations.....................: 229    2.045686/s
-    vus............................: 2      min=0        max=10
-    vus_max........................: 10     min=10       max=10
+    iteration_duration.............: avg=1.48s   min=1.43s    med=1.48s    max=2.04s    p(90)=1.5s     p(95)=1.51s  
+    iterations.....................: 564    5.271415/s
+    vus............................: 2      min=0         max=10
+    vus_max........................: 10     min=10        max=10
 
     NETWORK
-    data_received..................: 623 kB 5.6 kB/s
-    data_sent......................: 104 kB 932 B/s
+    data_received..................: 1.5 MB 14 kB/s
+    data_sent......................: 229 kB 2.1 kB/s
 
 
 
-time="2026-12-29T22:01:33+01:00" level=error msg="thresholds on metrics 'http_req_duration' have been crossed"

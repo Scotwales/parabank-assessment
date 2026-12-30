@@ -1,0 +1,7 @@
+node_modules/
+test-results/
+playwright-report/
+*.db
+target/
+*.apk
+.DS_Store
